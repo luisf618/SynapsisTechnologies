@@ -8,6 +8,10 @@
 
 ---
 
+## Proyecto CIMA
+
+Consulta la [distribución del monorepo y su flujo DevOps](04%20Vista%20de%20Implementaci%C3%B3n/Monorepo%20CIMA.md).
+
 ## 1. ¿Quiénes somos?
 
 **Synapsis Technologies** es un grupo de trabajo multifuncional ubicado en **Loja, Ecuador**, conformado por integrantes con conocimientos y responsabilidades en diferentes áreas de la ingeniería de software y las tecnologías de la información.

@@ -1,0 +1,20 @@
+{
+  "name": "cima",
+  "version": "0.0.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "workspaces": [
+    "clients/aplicacion-interna",
+    "clients/formulario-solicitud",
+    "clients/portal-representante",
+    "clients/app-movil",
+    "services/cima-backend",
+    "shared/contratos",
+    "shared/validaciones"
+  ],
+  "scripts": {
+    "verificar": "node ci-cd/integracion-continua/verificar.mjs"
+  }
+}
