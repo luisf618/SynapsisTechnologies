@@ -3,7 +3,7 @@
 **Innovación tecnológica | Ingeniería de Software | Inteligencia Artificial**
 
 <p align="center">
-  **Conectamos conocimientos, tecnología e innovación para desarrollar soluciones.**
+  <strong>Conectamos conocimientos, tecnología e innovación para desarrollar soluciones.</strong>
 </p>
 
 ---
