@@ -1,0 +1,28 @@
+{
+  "name": "cima",
+  "version": "0.0.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "workspaces": [
+    "clients/aplicacion-interna",
+    "clients/formulario-solicitud",
+    "clients/portal-representante",
+    "clients/app-movil",
+    "services/admisiones-service",
+    "services/planes-service",
+    "services/sesiones-service",
+    "services/seguimiento-service",
+    "services/recursos-service",
+    "services/pagos-service",
+    "services/recordatorios-service",
+    "shared/contratos",
+    "shared/validaciones",
+    "shared/acceso-y-permisos",
+    "shared/eventos"
+  ],
+  "scripts": {
+    "verificar": "node ci-cd/integracion-continua/verificar.mjs"
+  }
+}
