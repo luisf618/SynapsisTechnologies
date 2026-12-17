@@ -23,3 +23,27 @@ jobs:
           cache-dependency-path: Cima/package-lock.json
       - run: npm ci
       - run: npm run verificar
+
+
+  sonarqube:
+    name: Análisis de SonarQube
+    needs: verificar
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Analizar CIMA y esperar el Quality Gate
+        id: sonar
+        uses: SonarSource/sonarqube-scan-action@v7
+        env:
+          SONAR_HOST_URL: https://sonarcloud.io
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        with:
+          projectBaseDir: Cima
+          args: >
+            -Dsonar.organization=luisf618
+            -Dsonar.projectKey=luisf618_SynapsisTechnologies
+            -Dsonar.sources=.
+            -Dsonar.qualitygate.wait=true
