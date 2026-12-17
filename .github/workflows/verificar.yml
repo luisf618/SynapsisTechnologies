@@ -28,7 +28,9 @@ jobs:
   sonarqube:
     name: Análisis de SonarQube
     needs: verificar
-    if: github.event_name == 'push'
+    if: >-
+      github.event_name == 'push' ||
+      (github.base_ref == 'main' && github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
